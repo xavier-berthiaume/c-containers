@@ -1,0 +1,2 @@
+# .clang-tidy
+Checks: '-misc-unused-using-decls,-misc-include-cleaner'
